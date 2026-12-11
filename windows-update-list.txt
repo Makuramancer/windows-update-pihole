@@ -518,7 +518,7 @@
 0.0.0.0 fg.ds.b1.download.windowsupdate.com
 0.0.0.0 fg.v4.download.windowsupdate.com
 0.0.0.0 geo-prod.do.dsp.mp.microsoft.com
-0.0.0.0 geover-prod.do.dsp.mp.microsoft.com
+0.0.0.0 geover.prod.do.dsp.mp.microsoft.com
 0.0.0.0 msedge.b.tlu.dl.delivery.mp.microsoft.com
 0.0.0.0 neu-displaycatalogrp.frontdoor.bigcatalog.commerce.microsoft.com
 0.0.0.0 o-ring.msedge.net
